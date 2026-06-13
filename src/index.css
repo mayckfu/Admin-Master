@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary: #af195f;
+  --color-primary-fixed: #ffd9e2;
+  --color-secondary: #8a4a63;
+  --color-secondary-container: #fdadc9;
+  --color-tertiary: #64557d;
+  --color-tertiary-container: #7e6d97;
+  --color-background: #f9f9ff;
+  --color-on-surface: #121c2a;
+  --color-on-surface-variant: #584147;
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+  --color-surface: #f9f9ff;
+  --color-surface-container-low: #eff3ff;
+  --color-surface-container-high: #dee9fd;
+  --color-surface-container-lowest: #ffffff;
+  --color-outline-variant: #dfbec6;
+}
+
+body {
+  font-family: 'Manrope', system-ui, sans-serif;
+  background-color: #f9f9ff;
+  color: #121c2a;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Scrollbar Styles */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #dfbec6;
+  border-radius: 10px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #af195f;
+}
+
+/* Folder accent */
+.folder-accent {
+  position: relative;
+  border-top: 4px solid #af195f;
+}
+
+.folder-accent-orange {
+  position: relative;
+  border-top: 4px solid #ea580c;
+}
+
+.folder-accent-purple {
+  position: relative;
+  border-top: 4px solid #64557d;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  vertical-align: middle;
+}
+
+/* Glass effect card */
+.glass-card {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(8px);
+  border: 1px solid #dfbec6;
+}
+

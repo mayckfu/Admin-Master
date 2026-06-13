@@ -1,0 +1,6 @@
+{
+  "name": "SIGEC Saúde",
+  "description": "Public Health Management System for Covenants, Checklists, and Financial Operations",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
